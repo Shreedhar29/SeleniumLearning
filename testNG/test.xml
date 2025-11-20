@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationSuite">
+
+    <listeners>
+        <listener class-name="org.example.testNG.Listeners"/>
+    </listeners>
+
+    <parameter name="URL" value="www.testNg.com"/>
+
+    <test name="TestNGExample">
+        <classes>
+            <class name="org.example.testNG.Example1"/>
+            <class name="org.example.testNG.Example2"/>
+        </classes>
+    </test>
+
+    <test name="TestNGExample2">
+        <classes>
+            <class name="org.example.testNG.Example3"/>
+            <class name="org.example.testNG.Example4"/>
+        </classes>
+    </test>
+
+</suite>
